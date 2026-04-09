@@ -1,8 +1,4 @@
-# Main-README
-Full portfolio index 
-
 # Michael Holzheimer — Cybersecurity Portfolio
-
 ## About
 
 Cybersecurity professional with a BS in Cybersecurity (University of Maryland Global Campus) and CompTIA Security+ certification. Background in operations leadership, incident coordination, and infrastructure management developed through military service. Currently completing a SkillBridge internship in the cybersecurity industry ahead of separation in September 2026.
