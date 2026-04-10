@@ -148,4 +148,4 @@ Capture The Flag challenge writeup documenting a DFIR forensics exercise — ext
 
 ## Contact
 
-**LinkedIn:** [linkedin.com/in/michaelholzheimer](#)
+**LinkedIn:** [https://www.linkedin.com/in/michaelholzheimer](#)
