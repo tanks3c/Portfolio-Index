@@ -148,5 +148,4 @@ Capture The Flag challenge writeup documenting a DFIR forensics exercise — ext
 
 ## Contact
 
-**GitHub:** [github.com/PumpkinEscobar](https://github.com/PumpkinEscobar)
 **LinkedIn:** [linkedin.com/in/michaelholzheimer](#)
