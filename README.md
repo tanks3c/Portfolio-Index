@@ -142,6 +142,7 @@ Capture The Flag challenge writeup documenting a DFIR forensics exercise — ext
 |---|---|
 | BS in Cybersecurity — UMGC | Completed |
 | CompTIA Security+ | Completed |
+| AWS Cloud Practicioner | Completed |
 | CompTIA CySA+ | In Progress |
 
 ---
