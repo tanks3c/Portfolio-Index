@@ -21,7 +21,6 @@ This portfolio documents hands-on academic work spanning threat intelligence, cl
 | [Network Architecture — VLAN & Routing](#network-architecture--vlan--routing) | Networking | 802.1Q, inter-VLAN routing, network segmentation |
 | [Linux System Administration](#linux-system-administration) | Linux / SysAdmin | RHEL, systemd, SELinux, security hardening |
 | [HIPAA Security Training](#hipaa-security-training) | Compliance / GRC | HIPAA Security Rule, ePHI, breach notification |
-| [Physical Security Plan](#physical-security-plan) | Physical Security | Access controls, surveillance, personnel security |
 | [CTF — Windows Registry Forensics](#ctf--windows-registry-forensics) | DFIR / Forensics | Registry analysis, offline hive forensics, Eric Zimmerman tools |
 
 ---
@@ -113,16 +112,6 @@ Hands-on Red Hat Enterprise Linux (RHEL) system administration project covering 
 13-slide professional HIPAA training presentation covering the Security Rule, Privacy Rule, PHI/ePHI definitions, breach notification requirements, real-world breach scenarios, and staff compliance responsibilities. Designed for clinical and administrative healthcare staff.
 
 **Highlights:** HIPAA compliance | ePHI safeguards | Breach notification | Security awareness training
-
----
-
-## Physical Security Plan
-
-**[PumpkinEscobar/Physical-Security-Plan](https://github.com/PumpkinEscobar/Physical-Security-Plan)**
-
-Comprehensive physical security plan covering facility access controls, CCTV and surveillance design, data center physical security, personnel security policies, and alignment with NIST SP 800-53 physical and environmental protection controls.
-
-**Highlights:** Access controls | Surveillance | Personnel security | NIST SP 800-53 | Defense-in-depth
 
 ---
 
