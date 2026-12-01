@@ -2,7 +2,7 @@
 
 ## About
 
-Retiring veteran with a BS in Cybersecurity (University of Maryland Global Campus), AWS Cloud Pracitioner, and CompTIA Security+ certifications. Background in operations leadership, incident coordination, and infrastructure management developed through military service. Currently completing a SkillBridge internship in the cybersecurity industry ahead of retirement in September 2026.
+Retired USAF veteran with a BS in Cybersecurity (University of Maryland Global Campus), AWS Cloud Pracitioner, and CompTIA Security+ certifications. Background in operations leadership, incident coordination, and infrastructure management developed through military service. Currently completing a SkillBridge internship in the cybersecurity industry ahead of retirement in September 2026.
 
 This portfolio documents hands-on academic work spanning threat intelligence, cloud infrastructure, network architecture, vulnerability assessment, compliance, security policy, and Linux administration.
 
